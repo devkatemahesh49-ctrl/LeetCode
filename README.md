@@ -25,4 +25,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
