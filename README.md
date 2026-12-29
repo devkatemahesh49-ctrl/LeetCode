@@ -24,10 +24,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0007-reverse-integer) |
+| [0202-happy-number](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0202-happy-number) |
 ## Two Pointers
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0202-happy-number](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0202-happy-number) |
 ## Database
 |  |
 | ------- |
@@ -36,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0001-two-sum) |
+| [0202-happy-number](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0217-contains-duplicate) |
 ## Sorting
 |  |
@@ -54,4 +57,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0164-maximum-gap) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
