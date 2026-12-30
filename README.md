@@ -10,11 +10,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0137-single-number-ii) |
 | [0164-maximum-gap](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0164-maximum-gap) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0217-contains-duplicate) |
 ## Binary Search
 |  |
 | ------- |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -32,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0202-happy-number) |
 ## Database
 |  |
