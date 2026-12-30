@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0007-reverse-integer) |
+| [0050-powx-n](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0050-powx-n) |
 | [0202-happy-number](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0202-happy-number) |
 ## Two Pointers
 |  |
@@ -61,4 +62,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0202-happy-number) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
