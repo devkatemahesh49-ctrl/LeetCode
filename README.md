@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0054-spiral-matrix](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0054-spiral-matrix) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0136-single-number](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0137-single-number-ii) |
@@ -73,4 +74,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0050-powx-n](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0231-power-of-two) |
+## Matrix
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0054-spiral-matrix) |
+## Simulation
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
