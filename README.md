@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0137-single-number-ii) |
 | [0231-power-of-two](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0342-power-of-four) |
+| [0371-sum-of-two-integers](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0371-sum-of-two-integers) |
 ## Math
 |  |
 | ------- |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0342-power-of-four) |
+| [0371-sum-of-two-integers](https://github.com/devkatemahesh49-ctrl/LeetCode/tree/master/0371-sum-of-two-integers) |
 ## Two Pointers
 |  |
 | ------- |
